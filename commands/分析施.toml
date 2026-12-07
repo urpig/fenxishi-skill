@@ -1,0 +1,6 @@
+description = "分析施：K棒走勢時光機分析（蒙地卡羅模擬 + 歷史回測，給出勝率最高的2個策略）"
+prompt = """
+請使用 chart-timemachine（分析施）技能進行分析。
+使用者輸入：{{args}}
+依照技能 SKILL.md 的流程：抓取K線、執行 scripts/analyze_setup.py、輸出勝率最高的2個交易策略（進場、止損、止盈），並附上非投資建議聲明。
+"""
